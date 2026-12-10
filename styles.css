@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+:root { --pink: #ff4fc3; --cyan: #55f0ff; --ink: #09051e; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #09051e; }
+body { font-family: "Arial Black", Impact, sans-serif; color: white; }
+#game { position: fixed; inset: 0; width: 100%; height: 100%; }
+#hud { position: fixed; inset: 0; pointer-events: none; text-shadow: 2px 2px 0 rgba(0,0,0,.7); }
+#brand { position: absolute; left: 28px; top: 20px; font-size: 26px; letter-spacing: 2px; transform: skew(-8deg); }
+#brand span { color: var(--pink); }
+#wanted { position: absolute; right: 30px; top: 18px; color: rgba(255,255,255,.22); font-size: 27px; letter-spacing: 5px; }
+#status { position: absolute; left: 28px; bottom: 30px; width: 210px; }
+#status > div { display: grid; grid-template-columns: 58px 1fr; align-items: center; margin-top: 7px; }
+.label { font-size: 10px; letter-spacing: 1px; }
+.bar { height: 9px; border: 2px solid white; transform: skew(-18deg); background: rgba(0,0,0,.5); }
+.bar i { display: block; height: 100%; width: 100%; background: var(--cyan); }
+.bar.armor i { width: 72%; background: #ffc5ef; }
+#cash { position: absolute; right: 28px; bottom: 28px; color: #82f7b6; font-size: 24px; }
+#district { position: absolute; left: 50%; top: 20px; transform: translateX(-50%); color: rgba(255,255,255,.85); letter-spacing: 5px; font-size: 13px; }
+#objective { position: absolute; right: 28px; top: 60px; width: 230px; text-align: right; }
+#objective small { display: block; color: var(--pink); font-size: 9px; letter-spacing: 3px; }
+#objective span { font-family: Arial, sans-serif; font-size: 14px; }
+#minimap { position: absolute; left: 28px; bottom: 92px; width: 180px; height: 180px; border: 3px solid rgba(255,255,255,.9); border-radius: 50%; overflow: hidden; background: rgba(12,8,45,.75); box-shadow: 0 0 20px rgba(255,79,195,.25); }
+#vehicleInfo { position: absolute; right: 28px; bottom: 62px; opacity: 0; transition: opacity .2s; }
+#vehicleInfo.visible { opacity: 1; }
+#vehicleInfo b { font-size: 34px; }
+#vehicleInfo small { font-size: 11px; }
+#message { position: absolute; left: 50%; bottom: 48px; transform: translateX(-50%); font-family: Arial, sans-serif; font-size: 16px; opacity: 0; transition: opacity .25s; }
+#message.show { opacity: 1; }
+#startScreen { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; text-align: center; background: radial-gradient(circle at 50% 64%, rgba(255,91,183,.8) 0 7%, transparent 25%), linear-gradient(180deg, #162c75 0%, #da5f9e 65%, #24113e 66%); transition: opacity .8s, visibility .8s; }
+#startScreen.hidden { opacity: 0; visibility: hidden; }
+.sun { position: absolute; width: 220px; height: 220px; left: 50%; top: 48%; transform: translate(-50%,-50%); border-radius: 50%; background: repeating-linear-gradient(180deg, #ffe28a 0 12px, #ff8bb4 13px 19px); filter: drop-shadow(0 0 20px #ffb3d9); }
+.title { position: relative; z-index: 2; margin-bottom: 38px; transform: skew(-6deg); }
+.title small { font-size: 18px; letter-spacing: 10px; }
+.title h1 { margin: 2px 0 0; font-size: clamp(65px, 10vw, 128px); line-height: .72; letter-spacing: -8px; color: white; text-shadow: 5px 5px 0 #2539a5, 10px 10px 0 #ef58b1; }
+.title em { color: #ffcbef; font-style: italic; }
+#startButton { position: relative; z-index: 3; justify-self: center; border: 2px solid white; background: rgba(8,7,42,.82); color: white; padding: 14px 28px; font: 700 14px Arial, sans-serif; letter-spacing: 3px; cursor: pointer; box-shadow: 6px 6px 0 var(--pink); }
+#startButton:hover { transform: translate(3px,3px); box-shadow: 3px 3px 0 var(--pink); }
+#startScreen p { position: absolute; bottom: 18px; width: 100%; margin: 0; font: 11px Arial, sans-serif; letter-spacing: 1px; }

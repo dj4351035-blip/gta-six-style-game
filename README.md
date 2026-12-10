@@ -1,35 +1,26 @@
-# VICE STATE — 3D
+# VICE STATE
 
-An original GTA-inspired browser game prototype set in a neon 1980s-style city.
+An original third-person coastal-city driving and exploration prototype. This is an independent fan-inspired project, not affiliated with or using Grand Theft Auto VI assets, logos, characters, or maps.
 
-## Play
-
-Serve the folder locally:
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-An internet connection is required to load Three.js from jsDelivr.
+Open `http://localhost:8000`. An internet connection is needed to load Three.js from jsDelivr.
 
 ## Controls
 
-- **WASD / Arrow keys** — move or drive
-- **Shift** — sprint
+- **WASD / Arrow keys** — walk or drive
+- **Shift** — sprint on foot
 - **E** — enter or exit the sports car
-- Reach the pink mission marker to complete the first objective.
+- Drive or walk to the amber coastal marker to complete the first objective.
 
-## Features
+## Visual update
 
-- Real-time 3D rendering with Three.js
-- Third-person walking and driving cameras
-- Procedural city blocks, roads, windows, palms, and shadows
-- Collision detection for buildings
-- Driveable sports car
-- 3D mission marker, HUD, minimap, health, armor, and cash
+The latest pass adds a procedural sunset sky, coastal water and beach, denser textured building facades, rooftop details, street furniture, palms, crosswalks, a more detailed vehicle, and a cleaner cinematic HUD. All scene art is generated in code; no external game assets are bundled.
 
-## Tech
+## Technology
 
-HTML, CSS, Canvas 2D HUD, JavaScript, and Three.js.
+HTML, CSS, JavaScript, Three.js, procedural Canvas textures.
